@@ -1,11 +1,11 @@
-<p align="center"><img src="images/logo.svg" width="96" alt="Stadiary logo: a map pin with a stadium" /></p>
+<p align="center"><img src="images/logo.svg" width="96" alt="Tifario logo: a map pin with a stadium" /></p>
 
-<h1 align="center">Stadiary</h1>
+<h1 align="center">Tifario</h1>
 <p align="center"><b>Every match you have been to. Every ground. Ten sports. One app.</b><br />
 A mobile app for fans who travel to matches (Android & iOS) – in private development, getting ready for its first release.</p>
 
 > The source code is private, because this is a commercial product. This page shows what it does and how it is built.
-> I am happy to walk you through the code and the decisions in an interview. *Stadiary is a working name.*
+> I am happy to walk you through the code and the decisions in an interview.
 
 <p align="center">
   <img src="images/match.png" width="30%" alt="Card after a check-in: the match, the venue and the fan's counters" />
@@ -18,7 +18,7 @@ A mobile app for fans who travel to matches (Android & iOS) – in private devel
 
 Groundhoppers collect stadiums the way others collect stamps. The existing apps cover a single sport, yet in Germany,
 Scandinavia, the Netherlands and Poland the same people go to football on Saturday, handball on Sunday and ice hockey on Tuesday.
-Stadiary puts it all in one passport: football, handball, ice hockey, basketball, volleyball, floorball, field hockey,
+Tifario puts it all in one passport: football, handball, ice hockey, basketball, volleyball, floorball, field hockey,
 American football, speedway and rugby.
 
 ## What it does
@@ -29,6 +29,7 @@ American football, speedway and rugby.
 - **The passport** – matches, venues, countries, sports and leagues, completed leagues, streaks, badges and a personal map.
 - **History** – search any club, see its past matches and tick off the ones you attended.
 - **Friends** – who is at which match, plans to go, a notification when a friend checks in, rankings.
+- **Messages and spare tickets** – write to another fan, say you have a ticket to pass on or that you are looking for one.
 - **Shareable cards** – a match, a badge or the whole year as a picture for Instagram and others.
 - **Made by fans** – photos, missing venues and corrections go through review before everyone sees them.
 - English, German and Polish.
@@ -65,7 +66,7 @@ flowchart LR
 
 ## Quality
 
-I am a QA engineer, so tests are part of every feature: **420+ automated tests** cover the rules, the API against a real database,
+I am a QA engineer, so tests are part of every feature: **700+ automated tests** cover the rules, the API against a real database,
 every screen opened through the real navigation, and the offline cases. Calculations live in a pure domain layer without a database or
 HTTP, which keeps them quick to test.
 
